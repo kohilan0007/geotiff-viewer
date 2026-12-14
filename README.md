@@ -14,7 +14,7 @@ GeoTIFF Viewer removes that barrier. Double-click the app, choose a `.tif` file,
 
 **[Download the latest version for Windows](https://github.com/kohilan0007/geotiff-viewer/releases/latest)**
 
-1. Download `GeoTIFF_Viewer_v1.1.zip` from the release page. You do not need the "Source code" links.
+1. Download `GeoTIFF_Viewer_v1.2.zip` from the release page. You do not need the "Source code" links.
 2. Right-click the zip and choose **Extract All**.
 3. Open the extracted folder and double-click **GeoTIFF Viewer.exe**.
 
@@ -24,8 +24,9 @@ Requirements: Windows 10 or 11 (64-bit) and about 1.7 GB of free space. An inter
 
 ## Features
 
-- **Any file size.** Map tiles are generated on the fly from the original GeoTIFF, with no pre-processing, conversion or uploading. Tested on an orthomosaic of 98,556 x 94,939 pixels.
-- **Smooth zoom** from a full scheme overview down to rooftop and single-tree detail (zoom 16 to 24).
+- **Any file size.** Map tiles are generated on the fly from the original GeoTIFF, with no conversion or uploading. Tested on orthomosaics of up to 279,451 x 221,753 pixels (22 GB). Very large maps without built-in preview levels get a one-time preparation step with a progress bar.
+- **Incomplete files are detected.** If a download or export was cut off, the viewer says so, and repairs the file when only empty edge tiles are missing.
+- **Smooth zoom** from a full scheme overview down to the full detail of the file (up to zoom 25 for sub-centimetre imagery), plus two extra levels of magnification for precise counting.
 - **Automatic coordinate system detection.** Reads the CRS stored in the file. If none is stored, it checks whether the data is geographic, then tries Sri Lankan systems (UTM 43N to 45N and the SLD99 and Kandawala national grids).
 - **Counting.** Pick a type (Coconut Palm, Mango, Jackfruit, Banana, Teak, Rubber or your own) and click on the map. Points can have notes and a live summary is shown.
 - **Measurement** of distances (m, km) and areas (m², ha).
